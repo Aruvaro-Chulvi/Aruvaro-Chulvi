@@ -8,7 +8,7 @@
 
 ### Hi, I'm Álvaro 👋
 
-Together with Eric Uguet I build **[Offlined](https://github.com/Aruvaro-Chulvi/OFFLINED)**: Wikipedia, offline maps, school courses, an office suite and a private AI, all on your own computer or USB stick, working with no internet.
+Together with Eric I build **[Offlined](https://github.com/Aruvaro-Chulvi/OFFLINED)**: Wikipedia, offline maps, school courses, an office suite and a private AI, all on your own computer or USB stick, working with no internet.
 
 **[⬇️ Download Offlined for Windows](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest)** ·
 [🌐 offlined.org](https://www.offlined.org/) ·
