@@ -35,4 +35,4 @@ Open data and tools that grew out of Offlined. Each one also works on its own.
 
 ---
 
-<sub>Madrid 🇪🇸 · I answer in English and Spanish · If something here is useful to you, a ⭐ helps other people find it.</sub>
+<sub>Madrid, Spain · I answer in English and Spanish · If something here is useful to you, a ⭐ helps other people find it.</sub>
