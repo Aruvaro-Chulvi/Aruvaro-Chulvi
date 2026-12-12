@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://www.offlined.org/">
-    <img src="https://raw.githubusercontent.com/Aruvaro-Chulvi/OFFLINED/HEAD/readme_images/offlined_laptop.gif"
-         alt="Offlined running on a laptop: Wikipedia, maps and a local AI with no internet"
-         width="100%">
+    <img src="https://www.offlined.org/img/Offlined-Disk_3.png"
+         alt="Offlined on an external USB disk: everything you need, with no internet"
+         width="260">
   </a>
 </p>
 
