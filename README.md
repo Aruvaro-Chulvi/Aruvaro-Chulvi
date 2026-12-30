@@ -26,8 +26,8 @@ Open data and tools that grew out of Offlined. Each one also works on its own.
 |---|---|---|---|
 | [**OFFLINED**](https://github.com/Aruvaro-Chulvi/OFFLINED) | The app: downloads, README and issues (the code is not public) | The whole app | Proprietary EULA: free for personal use, paid licence for professional use |
 | [**OfflinedAddons**](https://github.com/Aruvaro-Chulvi/OfflinedAddons) | Addon SDK, template and signed catalogue | Add-ons menu | MIT (each addon has its own open licence) |
-| [**OfflinedLandmarks3D**](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D) | Open 3D models of monuments, placed where they really stand | Wiki Flight | Models CC BY 4.0 / CC0 · code MIT |
-| [**OfflinedTours**](https://github.com/Aruvaro-Chulvi/OfflinedTours) | Guided tours made of Wikipedia articles | Wiki Flight → Guided Tours | CC BY 4.0 / CC0 · code MIT |
+| [**OfflinedLandmarks3D**](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D) | Open 3D models of monuments, placed where they really stand | 3D Map Flight | Models CC BY 4.0 / CC0 · code MIT |
+| [**OfflinedTours**](https://github.com/Aruvaro-Chulvi/OfflinedTours) | Guided tours made of Wikipedia articles | 3D Map Flight → Guided Tours | CC BY 4.0 / CC0 · code MIT |
 | [**OfflinedSea3DModels**](https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels) | 3D shipwrecks and underwater sites at real scale | Wiki Submarine | Models CC BY 4.0 / CC0 · code MIT |
 | [**OfflinedSeafloor**](https://github.com/Aruvaro-Chulvi/OfflinedSeafloor) | The ocean floor offline (GEBCO 2026) as PMTiles, plus 5,000+ named undersea features | Seas & Oceans | CC BY-NC-SA 4.0 · scripts PolyForm NC |
 | [**OfflinedSeaCharts**](https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts) | OpenStreetMap sea marks, one pack per country | Seas & Oceans (nautical charts) | ODbL 1.0 · scripts PolyForm NC |
